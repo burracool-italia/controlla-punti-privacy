@@ -18,7 +18,7 @@
 <body>
 
 <h1>Privacy Policy — Controlla Punti Burraco</h1>
-<p class="aggiornato">Ultimo aggiornamento: 24 luglio 2026</p>
+<p class="aggiornato">Ultimo aggiornamento: 24 dicembre 2026</p>
 
 <div class="box">
 <p><strong>Controlla Punti</strong> è un'app per fotografare i fogli punteggio scritti a mano del gioco del
@@ -31,23 +31,46 @@ raccolti e come vengono utilizzati.</p>
 
 <h2>Dati raccolti e finalità</h2>
 <ul>
-  <li><strong>Email e password dell'account.</strong> Servono per creare e accedere al tuo account
-      tramite Firebase Authentication (servizio di Google). La password non è mai visibile né accessibile
-      da noi.</li>
+  <li><strong>Identificativo anonimo ed eventuale account.</strong> L'app funziona senza registrazione:
+      al primo avvio riceve un identificativo tecnico anonimo (Firebase Authentication, servizio di
+      Google). Se crei un account vengono trattate anche email e password; la password non è mai
+      visibile né accessibile da noi.</li>
   <li><strong>Foto dei fogli punteggio.</strong> Quando scatti o carichi una foto, viene inviata ai nostri
       server e trasmessa al servizio Claude di Anthropic per il riconoscimento automatico dei numeri
-      scritti a mano (tecnologia OCR/AI). Le foto <strong>non vengono conservate</strong> in modo
-      permanente sui nostri server dopo l'elaborazione; restano soggette alle policy di trattamento dati
-      di Anthropic per il tempo tecnico necessario a produrre la risposta.</li>
+      scritti a mano (tecnologia OCR/AI). Per la lettura le foto <strong>non vengono conservate</strong>
+      sui nostri server dopo l'elaborazione; restano soggette alle policy di trattamento dati
+      di Anthropic per il tempo tecnico necessario a produrre la risposta. L'unica eccezione è
+      l'invio facoltativo descritto qui sotto.</li>
   <li><strong>Dati di utilizzo dell'account.</strong> Numero di scansioni effettuate, credito residuo ed
       eventuali codici promozionali applicati, per gestire il servizio e il tuo abbonamento.</li>
   <li><strong>Permessi del dispositivo.</strong> Fotocamera e libreria foto, necessari per scattare o
       selezionare l'immagine del foglio punteggio da elaborare.</li>
 </ul>
 
+<h2>Invio facoltativo dei fogli per migliorare la lettura</h2>
+<p>Dalla versione 1.1.27 l'app chiede, una volta, se vuoi aiutarci ad addestrare il nostro lettore di
+punteggi. Non si invia nulla se non rispondi di sì, e l'app funziona allo stesso modo se rifiuti.</p>
+<ul>
+  <li><strong>Cosa viene inviato:</strong> quando un foglio letto risulta corretto (tutti i conti
+      tornano), la foto del foglio e i valori numerici della griglia che hai controllato. La foto può
+      contenere i nomi e i numeri di tessera dei giocatori scritti sul foglio.</li>
+  <li><strong>A cosa serve:</strong> solo ad addestrare il riconoscimento delle cifre scritte a mano.
+      Non viene usato per identificare persone né per pubblicità, e non viene ceduto a terzi.</li>
+  <li><strong>Cosa conserviamo:</strong> ritagliamo le sole caselle dei numeri, senza nomi, tessere o
+      riferimenti a chi ha inviato il foglio, poi cancelliamo la foto. La foto viene comunque cancellata
+      entro 6 mesi dall'invio. Finché non è cancellata resta collegata al tuo identificativo, per poterla
+      eliminare su tua richiesta. I ritagli dei numeri, ormai anonimi, restano nel materiale di
+      addestramento.</li>
+  <li><strong>Base giuridica:</strong> il tuo consenso (art. 6, par. 1, lett. a del GDPR).</li>
+  <li><strong>Come ritirare il consenso:</strong> dalle Impostazioni dell'app, voce «Migliora la
+      lettura», scegli «No»: non si invia più nulla e le tue foto non ancora cancellate vengono
+      eliminate dal server.</li>
+</ul>
+
 <h2>Servizi di terze parti utilizzati</h2>
 <ul>
-  <li><strong>Firebase (Google)</strong> — autenticazione dell'account.</li>
+  <li><strong>Firebase (Google)</strong> — autenticazione e database (contatori di utilizzo e, solo con
+      il tuo consenso, i fogli inviati fino alla loro cancellazione).</li>
   <li><strong>Anthropic (Claude API)</strong> — riconoscimento automatico dei punteggi dalle foto.</li>
   <li><strong>Railway</strong> — hosting del server che coordina l'elaborazione.</li>
 </ul>
@@ -57,7 +80,8 @@ contiene pubblicità né strumenti di tracciamento/analytics di terze parti.</p>
 <h2>Conservazione dei dati</h2>
 <p>I dati dell'account (email, credito, statistiche di utilizzo) vengono conservati fino a quando
 l'account resta attivo. Puoi richiedere la cancellazione del tuo account e dei relativi dati in
-qualsiasi momento scrivendo all'indirizzo email indicato sopra.</p>
+qualsiasi momento dalle Impostazioni dell'app o scrivendo all'indirizzo email indicato sopra.
+Per le foto inviate con il consenso valgono i tempi indicati sopra.</p>
 
 <h2>I tuoi diritti</h2>
 <p>Puoi in qualsiasi momento richiedere l'accesso, la correzione o la cancellazione dei tuoi dati
