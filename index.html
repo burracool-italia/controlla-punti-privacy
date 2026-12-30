@@ -18,7 +18,7 @@
 <body>
 
 <h1>Privacy Policy — Controlla Punti Burraco</h1>
-<p class="aggiornato">Ultimo aggiornamento: 26 dicembre 2026</p>
+<p class="aggiornato">Ultimo aggiornamento: 30 dicembre 2026</p>
 
 <div class="box">
 <p><strong>Controlla Punti</strong> è un'app per fotografare i fogli punteggio scritti a mano del gioco del
@@ -34,14 +34,16 @@ raccolti e come vengono utilizzati.</p>
   <li><strong>Identificativo anonimo.</strong> L'app non richiede registrazione: al primo avvio riceve un
       identificativo tecnico anonimo (Firebase Authentication, servizio di Google). Non chiediamo nome,
       indirizzo email, password o altri dati che permettano di identificarti.</li>
-  <li><strong>Foto dei fogli punteggio.</strong> Quando scatti o carichi una foto, viene inviata ai nostri
-      server e trasmessa al servizio Claude di Anthropic per il riconoscimento automatico dei numeri
-      scritti a mano (tecnologia OCR/AI). Per la lettura le foto <strong>non vengono conservate</strong>
-      sui nostri server dopo l'elaborazione; restano soggette alle policy di trattamento dati
-      di Anthropic per il tempo tecnico necessario a produrre la risposta. L'unica eccezione è
-      l'invio facoltativo descritto qui sotto.</li>
+  <li><strong>Foto dei fogli punteggio.</strong> Su Android, dalla versione 3.0.0, i punteggi vengono letti
+      direttamente sul tuo telefono: per la lettura la foto <strong>non viene inviata a nessuno</strong> e non
+      serve la connessione. Su iPhone, e su Android con le versioni precedenti, la foto viene inviata ai nostri
+      server e trasmessa al servizio Claude di Anthropic per il riconoscimento dei numeri scritti a mano
+      (tecnologia OCR/AI); non viene conservata sui nostri server dopo l'elaborazione e resta soggetta alle
+      policy di trattamento dati di Anthropic per il tempo tecnico necessario a produrre la risposta.
+      L'unica eccezione, su tutti i telefoni, è l'invio facoltativo descritto qui sotto.</li>
   <li><strong>Dati di utilizzo.</strong> Numero di scansioni effettuate, in totale e nel mese, e date del
-      primo e dell'ultimo utilizzo, collegati all'identificativo anonimo. Servono ad applicare il limite
+      primo e dell'ultimo utilizzo, collegati all'identificativo anonimo. Quando la lettura avviene sul
+      telefono, al server arriva solo il numero di letture fatte, appena c'è la connessione. Servono ad applicare il limite
       di 1000 scansioni al mese e a sapere quante persone usano l'app. Se hai accettato l'invio
       facoltativo dei fogli, contiamo anche quanti ne hai inviati, per sapere quante persone
       contribuiscono: il conteggio si azzera se ritiri il consenso.</li>
@@ -77,15 +79,18 @@ Dalla versione 2.0.0, se rifiuti, l'invito può ricomparire sotto il risultato o
 <ul>
   <li><strong>Firebase (Google)</strong> — identificativo anonimo e database (dati di utilizzo e, solo con
       il tuo consenso, i fogli inviati fino alla loro cancellazione).</li>
-  <li><strong>Anthropic (Claude API)</strong> — riconoscimento automatico dei punteggi dalle foto.</li>
-  <li><strong>Railway</strong> — hosting del server che coordina l'elaborazione.</li>
+  <li><strong>Anthropic (Claude API)</strong> — riconoscimento dei punteggi dalle foto,
+      solo quando la lettura non avviene sul telefono (iPhone e versioni Android precedenti alla 3.0.0).</li>
+  <li><strong>Railway</strong> — hosting del server che conta le scansioni e, quando serve,
+      coordina la lettura.</li>
 </ul>
 <p>Nessuno di questi dati viene venduto o condiviso con terzi per finalità pubblicitarie. L'app non
 contiene pubblicità né strumenti di tracciamento/analytics di terze parti.</p>
 
 <h2>Conservazione dei dati</h2>
 <p>I dati di utilizzo restano conservati finché il servizio è attivo; non contengono nulla che ci permetta
-di risalire a te. Il risultato dell'ultima lettura eseguita resta temporaneamente nella memoria del server,
+di risalire a te. Per le letture fatte dal server, il risultato dell'ultima resta temporaneamente nella
+memoria del server,
 per la diagnosi di eventuali problemi, fino alla lettura successiva o al riavvio quotidiano.
 Per le foto inviate con il consenso valgono i tempi indicati sopra.</p>
 
