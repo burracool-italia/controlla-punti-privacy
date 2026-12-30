@@ -34,9 +34,9 @@ raccolti e come vengono utilizzati.</p>
   <li><strong>Identificativo anonimo.</strong> L'app non richiede registrazione: al primo avvio riceve un
       identificativo tecnico anonimo (Firebase Authentication, servizio di Google). Non chiediamo nome,
       indirizzo email, password o altri dati che permettano di identificarti.</li>
-  <li><strong>Foto dei fogli punteggio.</strong> Su Android, dalla versione 3.0.0, i punteggi vengono letti
+  <li><strong>Foto dei fogli punteggio.</strong> Dalla versione 3.0.0, su Android e su iPhone, i punteggi vengono letti
       direttamente sul tuo telefono: per la lettura la foto <strong>non viene inviata a nessuno</strong> e non
-      serve la connessione. Su iPhone, e su Android con le versioni precedenti, la foto viene inviata ai nostri
+      serve la connessione. Con le versioni precedenti la foto viene inviata ai nostri
       server e trasmessa al servizio Claude di Anthropic per il riconoscimento dei numeri scritti a mano
       (tecnologia OCR/AI); non viene conservata sui nostri server dopo l'elaborazione e resta soggetta alle
       policy di trattamento dati di Anthropic per il tempo tecnico necessario a produrre la risposta.
@@ -80,7 +80,7 @@ Dalla versione 2.0.0, se rifiuti, l'invito può ricomparire sotto il risultato o
   <li><strong>Firebase (Google)</strong> — identificativo anonimo e database (dati di utilizzo e, solo con
       il tuo consenso, i fogli inviati fino alla loro cancellazione).</li>
   <li><strong>Anthropic (Claude API)</strong> — riconoscimento dei punteggi dalle foto,
-      solo quando la lettura non avviene sul telefono (iPhone e versioni Android precedenti alla 3.0.0).</li>
+      solo quando la lettura non avviene sul telefono (versioni dell'app precedenti alla 3.0.0).</li>
   <li><strong>Railway</strong> — hosting del server che conta le scansioni e, quando serve,
       coordina la lettura.</li>
 </ul>
